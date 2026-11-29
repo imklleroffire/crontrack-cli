@@ -1,0 +1,5 @@
+# Sample crontab for CronTrack CLI demo
+0 * * * * /usr/local/bin/backup-db.sh
+*/15 * * * * /usr/local/bin/sync-metrics.sh
+0 3 * * * /usr/local/bin/cleanup-tmp.sh
+30 6 * * 1-5 /usr/local/bin/daily-report.sh
